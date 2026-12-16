@@ -2,6 +2,10 @@
 
 > **2026-12-16 架构重构后本仓库已弃用。** 人格与核心记忆的组装已合并进 my-agent 的 Prompt Composer（`kernel/prompt/persona.mjs`，从委员目录读 `persona.md` 与 `memory/core.md`，保持原文本拼接语义与空文件处理）。my-agent 不再启动 `persona` MCP 子进程，也不再依赖本仓库；本仓库只保留历史实现与测试供追溯，不再新增功能。
 
+## 归档核对表
+
+逐模块迁移结论与人格数据保留说明见 [ARCHIVE.md](ARCHIVE.md)。结论：组装逻辑已迁入 `my-agent/kernel/prompt/persona.mjs`，原 `persona.md` 与 `memory/core.md` 数据格式与位置不变、未删除。
+
 ---
 
 # 原 README：agent-persona
