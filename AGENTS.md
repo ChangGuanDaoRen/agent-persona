@@ -1,4 +1,10 @@
-# AGENTS.md — agent-persona
+# AGENTS.md — agent-persona（已弃用）
+
+> **2026-12-16 起本项目已弃用。** 职责已并入 my-agent `kernel/prompt/persona.mjs`；不再新增功能，不再作为其他项目的运行时依赖。保留历史代码与测试供追溯，详见 README。
+
+---
+
+# 原 AGENTS：agent-persona
 
 独立的人格与核心记忆 MCP 项目，给多个 agent 共用；不依赖 my-agent。
 

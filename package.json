@@ -3,11 +3,15 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "多 agent 共用的只读人格与核心记忆 MCP 服务（零依赖，Node 原生）",
-  "bin": { "agent-persona": "./server.mjs" },
+  "description": "[已弃用 / DEPRECATED] 人格与核心记忆 MCP（历史实现；已并入 my-agent kernel/prompt/persona.mjs）",
+  "bin": {
+    "agent-persona": "./server.mjs"
+  },
   "scripts": {
     "start": "node server.mjs",
     "test": "node --test"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }

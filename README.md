@@ -1,4 +1,10 @@
-# agent-persona
+# agent-persona（已弃用 / DEPRECATED）
+
+> **2026-12-16 架构重构后本仓库已弃用。** 人格与核心记忆的组装已合并进 my-agent 的 Prompt Composer（`kernel/prompt/persona.mjs`，从委员目录读 `persona.md` 与 `memory/core.md`，保持原文本拼接语义与空文件处理）。my-agent 不再启动 `persona` MCP 子进程，也不再依赖本仓库；本仓库只保留历史实现与测试供追溯，不再新增功能。
+
+---
+
+# 原 README：agent-persona
 
 多 agent 共用的只读人格与核心记忆 MCP 服务（stdio，换行分帧 JSON-RPC 2.0）。
 
